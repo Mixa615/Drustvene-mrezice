@@ -1,0 +1,85 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:1.2rem;
+    text-align: center;
+}
+
+body {
+    background-color: rgb(151, 216, 180);
+}
+
+li {
+    padding: 1em;
+    margin: 1em;
+    list-style-type:none;
+}
+
+ul {
+    padding: 0;
+}
+
+a {
+    text-decoration:none;
+}
+
+a:active {
+    color:rgb(56, 242, 255);
+    text-decoration: none;
+}
+
+.kutija {
+    width: 10%;
+    padding: 0px;
+    border: 5px, solid, black;
+    margin: 0em 1em;
+    border-radius: 10px;
+}
+
+.kutija a {
+    text-shadow:0px 0px 10px green;
+    color: black;
+    transition: text-shadow 0.5s;
+}
+
+.nosac {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.meni a{
+    border: 4px solid black;
+    padding: 5px;
+    border-radius: 10px;
+    text-shadow:0px 0px 10px green;
+    color: black;
+    transition: text-shadow 0.5s, padding 0.5s;
+}
+
+.meni a:hover {
+    text-shadow: 0px 0px 6px rgb(0, 70, 128);
+    padding: 15px;
+}
+
+a:hover {
+    text-shadow: 0px 0px 6px rgb(0, 70, 128);
+}
+
+.meni a:focus {
+    text-shadow: 0px 0px 3px rgb(0, 36, 243);
+    padding: 3px;
+}
+
+a:focus {
+    text-shadow: 0px 0px 3px rgb(0, 36, 243);
+}
+
+
+
+td, th {
+    border: 2px solid black;
+    padding: 5px;
+}
+
+table {
+    border-collapse: collapse;
+}
